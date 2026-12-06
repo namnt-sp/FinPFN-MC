@@ -1,0 +1,23 @@
+M1v: ..\Ketqua\tinh_chinh\m1v_best.ckpt | SHA-256 3b4c3295fa7e182c...
+=== CSI 500 5/2023-6/2026 (vu tru 100 ma, lan chia 0-1) ===
+  100/765 ngay | 5.1 phut
+  200/765 ngay | 10.6 phut
+  300/765 ngay | 16.0 phut
+  400/765 ngay | 21.3 phut
+  500/765 ngay | 26.4 phut
+  600/765 ngay | 31.7 phut
+  700/765 ngay | 36.8 phut
+Buoc                                 IC TB  tang them  t(NW)
+M1                                  0.0429
++ trung binh phan hoach (M1+K)      0.0469    +0.0040   4.96
++ co nhom thay doi (M1v+K)          0.0500    +0.0031   2.47
++ xep chong (FinPFN-MC)             0.0526    +0.0027   1.52
+
+=== VN 2019-2024 (ca mat cat) ===
+Buoc                                 IC TB  tang them  t(NW)
+M1                                  0.0467
++ trung binh phan hoach (M1+K)      0.0519    +0.0052   3.53
++ co nhom thay doi (M1v+K)          0.0527    +0.0008   0.61
++ xep chong (FinPFN-MC)             0.0667    +0.0141   5.05
+
+Luu: ..\Ketqua\bo_tro\bac_thang.txt

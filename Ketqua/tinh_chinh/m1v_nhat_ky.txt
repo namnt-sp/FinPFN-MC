@@ -1,2 +1,105 @@
 == M1V | cot: ['rev1', 'rev5', 'mom20', 'mom60', 'vol20', 'dist_hi20', 'skew20', 'kurt20', 'co_bien_do', 'ty_le_r0'] | co nhom (30, 60) | 731 ngay HL, 243 ngay KD ==
 epoch 0 | val loss 1.41632 | val IC -0.0126
+== M1V | cot: ['rev1', 'rev5', 'mom20', 'mom60', 'vol20', 'dist_hi20', 'skew20', 'kurt20', 'co_bien_do', 'ty_le_r0'] | co nhom (30, 60) | 731 ngay HL, 243 ngay KD ==
+epoch 0 | val loss 1.41632 | val IC -0.0126
+epoch 1 | train 1.31339 | val loss 1.26878 | val IC -0.0095 *BEST* | 0.08 gio
+epoch 2 | train 1.27480 | val loss 1.25124 | val IC 0.0155 *BEST* | 0.15 gio
+epoch 3 | train 1.26773 | val loss 1.24445 | val IC 0.0273 *BEST* | 0.21 gio
+epoch 4 | train 1.26274 | val loss 1.24055 | val IC 0.0347 *BEST* | 0.29 gio
+epoch 5 | train 1.26009 | val loss 1.23714 | val IC 0.0396 *BEST* | 0.36 gio
+epoch 6 | train 1.26094 | val loss 1.23482 | val IC 0.0423 *BEST* | 0.42 gio
+epoch 7 | train 1.25822 | val loss 1.23303 | val IC 0.0444 *BEST* | 0.49 gio
+epoch 8 | train 1.25313 | val loss 1.23142 | val IC 0.0454 *BEST* | 0.56 gio
+epoch 9 | train 1.25367 | val loss 1.23039 | val IC 0.0458 *BEST* | 0.63 gio
+epoch 10 | train 1.25233 | val loss 1.22955 | val IC 0.0458 *BEST* | 0.70 gio
+epoch 11 | train 1.24952 | val loss 1.22909 | val IC 0.0464 *BEST* | 0.78 gio
+epoch 12 | train 1.25281 | val loss 1.22844 | val IC 0.0464 *BEST* | 0.85 gio
+epoch 13 | train 1.24838 | val loss 1.22788 | val IC 0.0462 *BEST* | 0.92 gio
+epoch 14 | train 1.25155 | val loss 1.22762 | val IC 0.0457 *BEST* | 0.99 gio
+epoch 15 | train 1.24903 | val loss 1.22707 | val IC 0.0455 *BEST* | 1.06 gio
+epoch 16 | train 1.25049 | val loss 1.22688 | val IC 0.0457 *BEST* | 1.13 gio
+epoch 17 | train 1.24917 | val loss 1.22650 | val IC 0.0454 *BEST* | 1.20 gio
+epoch 18 | train 1.24896 | val loss 1.22614 | val IC 0.0453 *BEST* | 1.27 gio
+epoch 19 | train 1.24917 | val loss 1.22596 | val IC 0.0455 *BEST* | 1.34 gio
+epoch 20 | train 1.24863 | val loss 1.22571 | val IC 0.0459 *BEST* | 1.41 gio
+epoch 21 | train 1.24430 | val loss 1.22541 | val IC 0.0463 *BEST* | 1.48 gio
+epoch 22 | train 1.24804 | val loss 1.22513 | val IC 0.0462 *BEST* | 1.56 gio
+epoch 23 | train 1.24301 | val loss 1.22481 | val IC 0.0463 *BEST* | 1.63 gio
+epoch 24 | train 1.24735 | val loss 1.22472 | val IC 0.0464 *BEST* | 1.70 gio
+epoch 25 | train 1.24483 | val loss 1.22457 | val IC 0.0468 *BEST* | 1.77 gio
+epoch 26 | train 1.24470 | val loss 1.22448 | val IC 0.0470 *BEST* | 1.84 gio
+epoch 27 | train 1.24517 | val loss 1.22439 | val IC 0.0471 *BEST* | 1.91 gio
+epoch 28 | train 1.24490 | val loss 1.22419 | val IC 0.0474 *BEST* | 1.97 gio
+epoch 29 | train 1.24313 | val loss 1.22394 | val IC 0.0476 *BEST* | 2.04 gio
+epoch 30 | train 1.24566 | val loss 1.22371 | val IC 0.0479 *BEST* | 2.11 gio
+epoch 31 | train 1.24360 | val loss 1.22371 | val IC 0.0482 | 2.18 gio
+epoch 32 | train 1.24344 | val loss 1.22360 | val IC 0.0485 *BEST* | 2.25 gio
+epoch 33 | train 1.24147 | val loss 1.22330 | val IC 0.0489 *BEST* | 2.32 gio
+epoch 34 | train 1.24431 | val loss 1.22322 | val IC 0.0492 *BEST* | 2.39 gio
+epoch 35 | train 1.24155 | val loss 1.22314 | val IC 0.0495 *BEST* | 2.46 gio
+epoch 36 | train 1.24697 | val loss 1.22302 | val IC 0.0498 *BEST* | 2.53 gio
+epoch 37 | train 1.24392 | val loss 1.22281 | val IC 0.0500 *BEST* | 2.60 gio
+epoch 38 | train 1.24276 | val loss 1.22275 | val IC 0.0504 *BEST* | 2.67 gio
+epoch 39 | train 1.24386 | val loss 1.22262 | val IC 0.0506 *BEST* | 2.74 gio
+epoch 40 | train 1.24107 | val loss 1.22245 | val IC 0.0508 *BEST* | 2.81 gio
+epoch 41 | train 1.24044 | val loss 1.22233 | val IC 0.0511 *BEST* | 2.88 gio
+epoch 42 | train 1.24345 | val loss 1.22228 | val IC 0.0514 *BEST* | 2.95 gio
+epoch 43 | train 1.23992 | val loss 1.22222 | val IC 0.0518 *BEST* | 3.02 gio
+epoch 44 | train 1.24176 | val loss 1.22220 | val IC 0.0523 *BEST* | 3.09 gio
+epoch 45 | train 1.23835 | val loss 1.22209 | val IC 0.0527 *BEST* | 3.16 gio
+epoch 46 | train 1.24016 | val loss 1.22199 | val IC 0.0531 *BEST* | 3.23 gio
+epoch 47 | train 1.24184 | val loss 1.22193 | val IC 0.0535 *BEST* | 3.30 gio
+epoch 48 | train 1.24048 | val loss 1.22181 | val IC 0.0539 *BEST* | 3.37 gio
+epoch 49 | train 1.23935 | val loss 1.22168 | val IC 0.0542 *BEST* | 3.44 gio
+epoch 50 | train 1.24232 | val loss 1.22165 | val IC 0.0546 *BEST* | 3.51 gio
+epoch 51 | train 1.23737 | val loss 1.22157 | val IC 0.0549 *BEST* | 3.58 gio
+epoch 52 | train 1.23957 | val loss 1.22145 | val IC 0.0552 *BEST* | 3.65 gio
+epoch 53 | train 1.23714 | val loss 1.22134 | val IC 0.0556 *BEST* | 3.72 gio
+epoch 54 | train 1.23938 | val loss 1.22126 | val IC 0.0561 *BEST* | 3.79 gio
+epoch 55 | train 1.23559 | val loss 1.22121 | val IC 0.0566 *BEST* | 3.86 gio
+epoch 56 | train 1.23896 | val loss 1.22112 | val IC 0.0570 *BEST* | 3.93 gio
+epoch 57 | train 1.24064 | val loss 1.22108 | val IC 0.0574 *BEST* | 4.00 gio
+epoch 58 | train 1.23776 | val loss 1.22107 | val IC 0.0577 *BEST* | 4.07 gio
+epoch 59 | train 1.23725 | val loss 1.22104 | val IC 0.0581 *BEST* | 4.14 gio
+epoch 60 | train 1.23787 | val loss 1.22096 | val IC 0.0583 *BEST* | 4.21 gio
+epoch 61 | train 1.23945 | val loss 1.22092 | val IC 0.0586 *BEST* | 4.28 gio
+epoch 62 | train 1.23793 | val loss 1.22092 | val IC 0.0589 *BEST* | 4.35 gio
+epoch 63 | train 1.23502 | val loss 1.22089 | val IC 0.0592 *BEST* | 4.42 gio
+epoch 64 | train 1.23827 | val loss 1.22088 | val IC 0.0594 *BEST* | 4.48 gio
+epoch 65 | train 1.23445 | val loss 1.22085 | val IC 0.0597 *BEST* | 4.55 gio
+epoch 66 | train 1.23991 | val loss 1.22084 | val IC 0.0599 *BEST* | 4.62 gio
+epoch 67 | train 1.23702 | val loss 1.22077 | val IC 0.0601 *BEST* | 4.69 gio
+epoch 68 | train 1.23856 | val loss 1.22077 | val IC 0.0603 *BEST* | 4.76 gio
+epoch 69 | train 1.23913 | val loss 1.22077 | val IC 0.0604 | 4.83 gio
+epoch 70 | train 1.23531 | val loss 1.22075 | val IC 0.0605 *BEST* | 4.90 gio
+epoch 71 | train 1.23838 | val loss 1.22066 | val IC 0.0607 *BEST* | 4.97 gio
+epoch 72 | train 1.23759 | val loss 1.22062 | val IC 0.0610 *BEST* | 5.04 gio
+epoch 73 | train 1.23642 | val loss 1.22061 | val IC 0.0612 *BEST* | 5.11 gio
+epoch 74 | train 1.23537 | val loss 1.22060 | val IC 0.0613 *BEST* | 5.18 gio
+epoch 75 | train 1.23614 | val loss 1.22064 | val IC 0.0615 | 5.25 gio
+epoch 76 | train 1.23966 | val loss 1.22058 | val IC 0.0616 *BEST* | 5.32 gio
+epoch 77 | train 1.23579 | val loss 1.22061 | val IC 0.0618 | 5.39 gio
+epoch 78 | train 1.23574 | val loss 1.22066 | val IC 0.0619 | 5.46 gio
+epoch 79 | train 1.23361 | val loss 1.22062 | val IC 0.0620 | 5.54 gio
+epoch 80 | train 1.23646 | val loss 1.22061 | val IC 0.0621 | 5.61 gio
+epoch 81 | train 1.23380 | val loss 1.22060 | val IC 0.0621 | 5.68 gio
+epoch 82 | train 1.23728 | val loss 1.22060 | val IC 0.0621 | 5.75 gio
+epoch 83 | train 1.23512 | val loss 1.22056 | val IC 0.0621 *BEST* | 5.82 gio
+epoch 84 | train 1.23528 | val loss 1.22060 | val IC 0.0622 | 5.89 gio
+epoch 85 | train 1.23751 | val loss 1.22061 | val IC 0.0623 | 5.96 gio
+epoch 86 | train 1.23405 | val loss 1.22058 | val IC 0.0624 | 6.02 gio
+epoch 87 | train 1.23505 | val loss 1.22055 | val IC 0.0624 *BEST* | 6.09 gio
+epoch 88 | train 1.23425 | val loss 1.22052 | val IC 0.0625 *BEST* | 6.16 gio
+epoch 89 | train 1.23556 | val loss 1.22051 | val IC 0.0625 *BEST* | 6.23 gio
+epoch 90 | train 1.23251 | val loss 1.22047 | val IC 0.0625 *BEST* | 6.30 gio
+epoch 91 | train 1.23374 | val loss 1.22045 | val IC 0.0626 *BEST* | 6.37 gio
+epoch 92 | train 1.23277 | val loss 1.22045 | val IC 0.0627 *BEST* | 6.44 gio
+epoch 93 | train 1.23619 | val loss 1.22044 | val IC 0.0627 *BEST* | 6.51 gio
+epoch 94 | train 1.23390 | val loss 1.22042 | val IC 0.0627 *BEST* | 6.58 gio
+epoch 95 | train 1.23733 | val loss 1.22038 | val IC 0.0628 *BEST* | 6.65 gio
+epoch 96 | train 1.23181 | val loss 1.22035 | val IC 0.0629 *BEST* | 6.72 gio
+epoch 97 | train 1.23463 | val loss 1.22031 | val IC 0.0630 *BEST* | 6.79 gio
+epoch 98 | train 1.23600 | val loss 1.22032 | val IC 0.0630 | 6.86 gio
+epoch 99 | train 1.23477 | val loss 1.22035 | val IC 0.0631 | 6.92 gio
+epoch 100 | train 1.23719 | val loss 1.22034 | val IC 0.0631 | 6.99 gio
+XONG M1V: best val loss 1.22031 | val IC 2020 0.0630 | 100 epoch | luu m1v_best.ckpt
