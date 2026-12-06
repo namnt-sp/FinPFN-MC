@@ -1,0 +1,21 @@
+(1) Chenh lech rank IC theo ngay (Newey-West do tre 5; p chua hieu chinh)
+ CSI500 (765 ngay)
+  FinPFN-MC - (M1+K)           +0.0056 | t =  2.56 | p hai phia = 0.0105
+  M1 - LightGBM                -0.0026 | t = -0.53 | p hai phia = 0.596
+ CSI300 (765 ngay)
+  FinPFN-MC - (M1+K)           +0.0038 | t =  1.42 | p hai phia = 0.155
+  M1 - LightGBM                -0.0007 | t = -0.10 | p hai phia = 0.922
+ VN-100 (1499 ngay)
+  FinPFN-MC - (M1+K)           +0.0148 | t =  4.90 | p hai phia = 9.39e-07
+  M1 - LightGBM                -0.0102 | t = -1.90 | p hai phia = 0.0581
+
+(2) Do on dinh xep hang VN-100 (tuong quan Spearman du bao hai ngay lien tiep)
+  M1                   0.239
+  M1 + K (K = 20)      0.287
+  FinPFN-MC (K = 1)    0.344
+  FinPFN-MC (K = 20)   0.412
+
+(3) Tuong quan Spearman trung binh theo ngay giua du bao (VN-100)
+  M1 ~ LGBM         0.05
+  MC ~ LGBM         0.43
+  MC ~ Tron chinh   0.72

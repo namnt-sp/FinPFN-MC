@@ -1,0 +1,8 @@
+Hinh 2 - rank IC TB CSI 500: M1 0.0426, Trộn chính 0.0489, FinPFN-MC 0.0516
+Hinh 2 - rank IC TB VN-100 (1499 ngay): M1 0.0467, Trộn chính 0.0670, FinPFN-MC 0.0667
+Hinh 3 - VN-100 (IC TB; do on dinh TB):
+   M1           0.0467; 0.239
+   FinPFN-MC    0.0667; 0.412
+   Ridge        0.0421; 0.661
+   LightGBM     0.0569; 0.229
+   Trộn chính   0.0670; 0.437

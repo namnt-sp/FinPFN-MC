@@ -1,0 +1,7 @@
+Thiet bi: cuda (NVIDIA GeForce GTX 1060 6GB)
+CSI 500: 50 ngay, TB 498 ma/ngay
+  M1 (K=1)           0.104 giay/ngay (do lech 0.013)
+  FinPFN-MC (K=20)   1.736 giay/ngay (do lech 0.032)
+VN-100: 50 ngay, TB 80 ma/ngay
+  M1 (K=1)           0.037 giay/ngay (do lech 0.006)
+  FinPFN-MC (K=20)   0.289 giay/ngay (do lech 0.004)
