@@ -1,0 +1,20 @@
+H1 csi500: MC - M1: chenh lech +0.0090 | KTC95% (tre 5) [+0.0051; +0.0129]
+   tre  1: t =   4.37 | p hai phia = 1.25e-05
+   tre  5: t =   4.52 | p hai phia = 6.28e-06
+   tre 10: t =   4.43 | p hai phia = 9.30e-06
+   tre 20: t =   4.22 | p hai phia = 2.43e-05
+H1 csi300: MC - M1: chenh lech +0.0069 | KTC95% (tre 5) [+0.0020; +0.0117]
+   tre  1: t =   2.67 | p hai phia = 7.60e-03
+   tre  5: t =   2.76 | p hai phia = 5.77e-03
+   tre 10: t =   2.76 | p hai phia = 5.73e-03
+   tre 20: t =   2.74 | p hai phia = 6.13e-03
+H2 VN-100 IC: MC - M1: chenh lech +0.0200 | KTC95% (tre 5) [+0.0137; +0.0263]
+   tre  1: t =   6.35 | p hai phia = 2.17e-10
+   tre  5: t =   6.22 | p hai phia = 4.86e-10
+   tre 10: t =   6.17 | p hai phia = 6.65e-10
+   tre 20: t =   5.97 | p hai phia = 2.33e-09
+H2 VN-100 on dinh: MC - M1: chenh lech +0.1734 | KTC95% (tre 5) [+0.1604; +0.1865]
+   tre  1: t =  32.08 | p hai phia = 9.47e-226
+   tre  5: t =  26.10 | p hai phia = 3.51e-150
+   tre 10: t =  22.90 | p hai phia = 4.59e-116
+   tre 20: t =  19.28 | p hai phia = 8.06e-83

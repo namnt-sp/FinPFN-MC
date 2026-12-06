@@ -1,0 +1,29 @@
+=== Do nhay theo phan hoach | VN-100 | ma bam khop cau hinh khoa (2026-10-20T16:13:02) ===
+1500 ngay | thiet bi cuda
+  100/1500 ngay | 1.1 phut
+  200/1500 ngay | 2.3 phut
+  300/1500 ngay | 3.5 phut
+  400/1500 ngay | 4.6 phut
+  500/1500 ngay | 5.8 phut
+  600/1500 ngay | 7.1 phut
+  700/1500 ngay | 8.4 phut
+  800/1500 ngay | 9.7 phut
+  900/1500 ngay | 11.1 phut
+  1000/1500 ngay | 12.6 phut
+  1100/1500 ngay | 14.0 phut
+  1200/1500 ngay | 15.4 phut
+  1300/1500 ngay | 16.7 phut
+  1400/1500 ngay | 18.0 phut
+  1500/1500 ngay | 19.3 phut
+Kiem tra tai lap lan A (5 ngay dau, 4 cau hinh): sai lech tuyet doi lon nhat = 0.00e+00
+
+1500 ngay, TB 93 ma/ngay
+Tuong quan hang (Spearman) giua lan A va lan B theo ngay; trung nhom 20% dau; IC hai lan
+Cau hinh     K   TQ TB  TQ trung vi  TQ min  Trung top20%  IC lan A  IC lan B  |IC A - B|
+M1           1   0.793        0.816   0.037         0.615    0.0467    0.0470      0.0003
+M1+K        20   0.982        0.985   0.883         0.892    0.0519    0.0522      0.0003
+MC          20   0.984        0.985   0.932         0.906    0.0667    0.0657      0.0010
+MC_K1        1   0.796        0.809   0.154         0.663    0.0591    0.0600      0.0009
+
+Doc ket qua: TQ cang gan 1 thi du bao cang it phu thuoc vao cach chia nhom.
+Luu: ..\Ketqua\kiem_tra_vn100\du_bao_lan_B.parquet
