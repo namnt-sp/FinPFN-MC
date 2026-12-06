@@ -1,0 +1,11 @@
+So ngay: 301 | ma/ngay: 406
+
+Mo hinh              IC TB     IR  On dinh ngay-ngay
+finpfn              0.0401  0.626              0.140
+finpfn_minh         0.0397  0.645              0.125
+ridge               0.0413  0.576              0.536
+lgbm                0.0455  0.672              0.398
+tron_deu_3          0.0542  0.744              0.376
+tb_2_phan_hoach     0.0461  0.704              0.172
+
+Tuong quan hang FinPFN-Ridge: 0.167 | FinPFN-LGBM: 0.158
